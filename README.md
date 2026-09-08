@@ -8,6 +8,23 @@
 
 **Automated background backups of WhatsApp Business databases and media files to Google Drive.**
 
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <strong>Backup</strong><br/>
+      <img src="assets/screenshots/Backup.jpg" alt="Backup" />
+    </td>
+    <td align="center" width="33%">
+      <strong>History</strong><br/>
+      <img src="assets/screenshots/History.jpg" alt="History" />
+    </td>
+    <td align="center" width="33%">
+      <strong>Settings</strong><br/>
+      <img src="assets/screenshots/Settings.jpg" alt="Settings" />
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 📱 At a Glance
