@@ -8,7 +8,7 @@
 
 **Automated background backups of WhatsApp Business databases and media files to Google Drive.**
 
-🌐 **Official Product Page & Interactive Demo:** [https://www.wabackup.nanduverse.com](https://www.wabackup.nanduverse.com)
+🌐 **Official Product Page & Interactive Demo:** [https://wabackup.nanduverse.com](https://wabackup.nanduverse.com)
 
 <table width="100%">
   <tr>
